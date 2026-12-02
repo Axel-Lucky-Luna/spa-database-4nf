@@ -4,7 +4,7 @@ Diseño e implementación de una base de datos relacional normalizada hasta **Cu
 
 ## Diagrama Entidad-Relación (DER)
 
-![Diagrama Entidad Relación](diagrama_er.png)
+![Diagrama Entidad Relación](Diagrama_er.png)
 
 ## Arquitectura y Decisiones de Diseño
 
