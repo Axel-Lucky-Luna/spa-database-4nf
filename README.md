@@ -1,6 +1,6 @@
 # Sistema de Gestión de Reservas e Inventario para Spa (PostgreSQL - 4NF)
 
-Diseño e implementación de una base de datos relacional normalizada hasta **Cuarta Forma Normal (4NF)** para sustituir flujos operativos manuales basados en hojas de cálculo planas.
+Diseño e implementación de una base de datos relacional normalizada hasta **Cuarta Forma Normal (4NF)** para sustituir flujos operativos manuales basados en hojas de cálculo planas. (solo el esquema y tablas pues los datos son privados)
 
 ## Diagrama Entidad-Relación (DER)
 
